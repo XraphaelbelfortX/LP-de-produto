@@ -1,0 +1,47 @@
+header {
+    
+    background-color: var(--background-color);
+    padding: 1.5rem 2rem;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    
+    & a {
+        text-decoration: none;
+        color: var(--text-color-secondary);
+    }
+}
+
+.menu-options {
+    display: flex;
+    margin-left: auto;
+    gap:1.5rem;
+    align-items: center;
+    font-family: var(--font-family);
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+}
+
+
+#download-now {
+    padding: 0.75rem 1.5rem;
+    background-color: var(--text-color-primary);
+    border-radius: .5rem;
+    color: var(--background-color);
+    font-family: var(--font-family);
+    font-size: 1rem;
+}
+
+.hero-section {
+    width: 100%;
+    height: 100dvh;
+}
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
